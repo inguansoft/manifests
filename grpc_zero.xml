@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com/" />
+  
+  <default revision="master" remote="github" sync-j="4" />
+
+  <project path="external/grpc" name="grpc/grpc" revision="v1.68.0" groups="default,cpp">
+    <copyfile src="etc/autotools.py" dest="autotools.py" />
+  </project>
+  
+  <project path="external/protobuf" name="protocolbuffers/protobuf" revision="v28.2" groups="default,cpp" />
+  <project path="app" name="inguansoft/grpc_zero" revision="main" />
+
+</manifest>
